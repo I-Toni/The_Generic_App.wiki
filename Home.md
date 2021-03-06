@@ -1,5 +1,5 @@
                                             
-                                                                    THE GENERIC APP
+                                                       THE GENERIC APP
 
 ## Project Overview
 > A template for a generic web application that will be the starting point for (lack of a better word) a Client (Business Owner) - Customer interaction. The goal is to allow a customer to go through the interface and build their product on the platform, then send a request/order to the Client/Business. Finally, the application will simply notify the client of the details of the request. On the client side, they will be able to add categories, features for that category, and various select options for each feature. The client will also be able to update/delete categories, features and options. To elaborate, clients will set all this up within the interface of the web app, without having to consult an administrator/developer. Customers/users that arrive on the home page do not need to sign in to select a category and/or go through the entire process to build their order. However, the client will need to log in to implement client features. Simple right?!
